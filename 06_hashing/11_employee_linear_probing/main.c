@@ -1,11 +1,3 @@
-/*
- * Program 11 : Employee Record Management using Hashing (Linear Probing)
- * Topic      : Hashing
- * Source     : Problem statement 10 (Part B)
- * Hash       : H(K) = K mod m ; collisions resolved by linear probing
- *              (index, index+1, index+2, ... wrapping around)
- * Time       : insert/search O(1) average, O(m) worst      Space : O(m)
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -44,7 +36,7 @@ static void searchEmp(int id) {
     int h = hash(id);
     for (int i = 0; i < m; i++) {
         int j = (h + i) % m;
-        if (!table[j].used) break;                 /* empty slot: key cannot be further on */
+        if (!table[j].used) break;
         if (table[j].id == id) {
             printf("FOUND at index %d after %d probe(s): ID=%d Name=%s Dept=%s Salary=%.2f\n",
                    j, i + 1, table[j].id, table[j].name, table[j].dept, table[j].salary);

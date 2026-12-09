@@ -1,9 +1,3 @@
-/*
- * Program 03 : Binary Tree created in Level Order + Preorder/Inorder/Postorder
- * Topic      : Trees and Tree Traversals
- * Source     : Problem statement 4 (Part A)
- * Time       : create O(n), each traversal O(n)     Space : O(n) (queue + recursion)
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -21,8 +15,7 @@ static void freeTree(Node *r) {
     freeTree(r->left); freeTree(r->right); free(r);
 }
 
-/* Reads n integers; each new value is attached to the first node (in level
- * order) that still has a free child slot. */
+
 static Node *createTree(int n) {
     if (n <= 0) return NULL;
     Node **q = malloc(n * sizeof *q);

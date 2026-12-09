@@ -1,13 +1,3 @@
-/*
- * Program 05 : Right-Threaded (single threaded) Binary Search Tree
- * Topic      : Threaded Binary Trees
- * Source     : Own program (no matching problem statement)
- * Idea       : A NULL right pointer is replaced by a "thread" to the inorder
- *              successor, so inorder/preorder need NO stack and NO recursion.
- *              rthread = 1 -> right is a thread, rthread = 0 -> right is a child.
- *              The last node in inorder keeps right = NULL (thread to nothing).
- * Time       : insert O(h), traversals O(n)      Space : O(1) extra for traversal
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -29,10 +19,10 @@ static TNode *insert(TNode *root, int key) {
     if (!tmp) { perror("malloc"); exit(1); }
     tmp->data = key; tmp->left = NULL; tmp->rthread = 1;
     if (!par) { tmp->right = NULL; return tmp; }
-    if (key < par->data) {                 /* new left child: successor is parent */
+    if (key < par->data) {
         tmp->right = par;
         par->left = tmp;
-    } else {                               /* new right child: inherits parent's thread */
+    } else {
         tmp->right = par->right;
         par->right = tmp;
         par->rthread = 0;
@@ -59,7 +49,7 @@ static void preorder(TNode *root) {
         printf("%d ", cur->data);
         if (cur->left) cur = cur->left;
         else {
-            while (cur && cur->rthread) cur = cur->right;   /* follow threads up */
+            while (cur && cur->rthread) cur = cur->right;
             if (cur) cur = cur->right;
         }
     }

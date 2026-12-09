@@ -1,10 +1,3 @@
-/*
- * Program 09 : Graph of Cities - Adjacency Matrix, DFS and BFS reachability
- * Topic      : Graphs and Graph Traversals
- * Source     : Problem statement 5 (Part A)
- * Graph      : directed (digraph); adj[i][j] = 1 means a road/route from i to j
- * Time       : O(V^2) for DFS and BFS with a matrix      Space : O(V^2)
- */
 #include <stdio.h>
 #include <string.h>
 

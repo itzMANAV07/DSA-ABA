@@ -1,10 +1,3 @@
-/*
- * Program 02 : Circular Queue (float data, so integers work too)
- * Topic      : Stack and Queue Applications
- * Source     : Problem statement 7 (Part B)
- * Operations : insert, delete, display, overflow/underflow demo
- * Time       : O(1) insert/delete, O(n) display      Space : O(SIZE)
- */
 #include <stdio.h>
 
 #define SIZE 5
@@ -16,7 +9,7 @@ static int  isFull(const CQueue *q)  { return q->count == SIZE; }
 static int  isEmpty(const CQueue *q) { return q->count == 0; }
 
 static int insertCQ(CQueue *q, float v) {
-    if (isFull(q)) return 0;                       /* overflow  */
+    if (isFull(q)) return 0;
     q->rear = (q->rear + 1) % SIZE;
     q->data[q->rear] = v;
     q->count++;
@@ -24,7 +17,7 @@ static int insertCQ(CQueue *q, float v) {
 }
 
 static int deleteCQ(CQueue *q, float *v) {
-    if (isEmpty(q)) return 0;                      /* underflow */
+    if (isEmpty(q)) return 0;
     *v = q->data[q->front];
     q->front = (q->front + 1) % SIZE;
     q->count--;

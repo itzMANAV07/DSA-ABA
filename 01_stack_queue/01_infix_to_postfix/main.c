@@ -1,11 +1,3 @@
-/*
- * Program 01 : Infix to Postfix Expression Converter (Stack application)
- * Topic      : Stack and Queue Applications
- * Source     : Problem statement 6 (Part B)
- * Operators  : + - * / % ^   (^ is right associative), parentheses
- * Operands   : alphanumeric tokens (A, x1, 25, abc ...)
- * Time       : O(n)      Space : O(n)
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -34,7 +26,7 @@ static int prec(char op) {
     return 0;
 }
 
-/* Returns 1 on success, 0 if the expression is invalid. */
+
 static int infixToPostfix(const char *in, char *out) {
     int i = 0, k = 0, expectOperand = 1, depth = 0;
     top = -1;
@@ -92,11 +84,11 @@ static void runTests(void) {
         {"((A+B)*C)^D",      "A B + C * D ^"},
         {"a1+b2%c3",         "a1 b2 c3 % +"},
         {"10+20*30",         "10 20 30 * +"},
-        {"A+*B",             NULL},   /* invalid: operator after operator   */
-        {"(A+B",             NULL},   /* invalid: missing ')'               */
-        {"A+B)",             NULL},   /* invalid: extra ')'                 */
-        {"A B",              NULL},   /* invalid: two operands in a row     */
-        {"()",               NULL}    /* invalid: empty parentheses         */
+        {"A+*B",             NULL},
+        {"(A+B",             NULL},
+        {"A+B)",             NULL},
+        {"A B",              NULL},
+        {"()",               NULL}
     };
     int n = (int)(sizeof t / sizeof t[0]), pass = 0;
     char out[3 * MAX];

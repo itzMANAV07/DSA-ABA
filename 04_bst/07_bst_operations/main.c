@@ -1,10 +1,3 @@
-/*
- * Program 07 : Binary Search Tree - create, traversals, search
- * Topic      : Binary Search Trees (BST)
- * Source     : Problem statement 9 (Part B)
- * Time       : insert/search O(h) (O(log n) average, O(n) worst), traversals O(n)
- * Space      : O(n) for the tree, O(h) recursion
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -27,7 +20,7 @@ static void inorder(Node *r)   { if (r) { inorder(r->left);  printf("%d ", r->da
 static void preorder(Node *r)  { if (r) { printf("%d ", r->data); preorder(r->left); preorder(r->right); } }
 static void postorder(Node *r) { if (r) { postorder(r->left); postorder(r->right); printf("%d ", r->data); } }
 
-/* returns depth (root = 0) or -1 when the key is absent */
+
 static int search(Node *r, int key) {
     int depth = 0;
     while (r) {

@@ -1,10 +1,3 @@
-/*
- * Program 08 : BST - Insert, Delete (3 cases), Min/Max, Height, Lowest Common Ancestor
- * Topic      : Binary Search Trees (BST)
- * Source     : Own program (problem statement 9 covers create/traverse/search only)
- * Time       : insert/delete/LCA/min/max O(h), height & inorder O(n)
- * Space      : O(n) tree, O(h) recursion
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -32,9 +25,9 @@ static Node *removeKey(Node *r, int key, int *found) {
     else if (key > r->data) r->right = removeKey(r->right, key, found);
     else {
         *found = 1;
-        if (!r->left)  { Node *t = r->right; free(r); return t; }   /* 0 or 1 child */
+        if (!r->left)  { Node *t = r->right; free(r); return t; }
         if (!r->right) { Node *t = r->left;  free(r); return t; }
-        Node *s = minNode(r->right);                                  /* 2 children   */
+        Node *s = minNode(r->right);
         int dummy;
         r->data = s->data;
         r->right = removeKey(r->right, s->data, &dummy);

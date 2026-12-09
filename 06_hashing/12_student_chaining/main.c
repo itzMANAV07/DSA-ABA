@@ -1,12 +1,3 @@
-/*
- * Program 12 : Student Records using Hashing with Separate Chaining
- * Topic      : Hashing
- * Source     : Own program (problem statement 10 already used for linear probing)
- * Hash       : H(roll) = roll mod m ; each bucket is a linked list (insert at head)
- * Time       : insert O(1) after the duplicate check, search/delete O(1 + alpha) average
- *              where alpha = n/m (load factor); O(n) worst case
- * Space      : O(m + n)
- */
 #include <stdio.h>
 #include <stdlib.h>
 

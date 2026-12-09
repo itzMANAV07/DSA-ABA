@@ -1,13 +1,3 @@
-/*
- * Program 14 : Priority Task Scheduler - merging two task queues with Leftist Heaps
- * Topic      : Leftist Trees
- * Source     : Own program (no matching problem statement)
- * Idea       : Two departments keep their own leftist heap of tasks (lower number
- *              = higher priority). Merging the two queues is one O(log n) call,
- *              which is the main advantage of leftist heaps over binary heaps
- *              (merging two binary heaps costs O(n)).
- * Time       : add / execute / merge O(log n)     Space : O(n)
- */
 #include <stdio.h>
 #include <stdlib.h>
 

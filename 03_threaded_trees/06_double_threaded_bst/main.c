@@ -1,13 +1,3 @@
-/*
- * Program 06 : Fully (Double) Threaded Binary Search Tree
- * Topic      : Threaded Binary Trees
- * Source     : Own program (no matching problem statement)
- * Idea       : NULL left pointers point to the inorder PREDECESSOR and NULL right
- *              pointers point to the inorder SUCCESSOR, so the tree can be walked
- *              forward and backward without a stack.
- *              lthread / rthread = 1 -> pointer is a thread, 0 -> real child.
- * Time       : insert O(h), traversals O(n)      Space : O(1) extra for traversal
- */
 #include <stdio.h>
 #include <stdlib.h>
 

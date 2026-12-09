@@ -1,6 +1,4 @@
 #!/usr/bin/env bash
-# Compiles every program, runs it on its input.txt and compares with output.txt.
-# (Program 11 prints memory addresses, which change every run, so they are masked.)
 set -eu
 cd "$(dirname "$0")"
 pass=0
@@ -18,7 +16,6 @@ for src in */*/main.c; do
         continue
     fi
     if [ "$name" = "11_employee_linear_probing" ]; then
-        # %p is implementation-defined: normalize the complete address column and its padding.
         sed -E 's/\r$//; s/^([[:space:]]*[0-9]+[[:space:]]+)[^[:space:]]+[[:space:]]+/\1ADDR /' \
             "/tmp/$name.raw" > "/tmp/$name.out"
         sed -E 's/\r$//; s/^([[:space:]]*[0-9]+[[:space:]]+)[^[:space:]]+[[:space:]]+/\1ADDR /' \

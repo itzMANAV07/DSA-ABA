@@ -1,13 +1,3 @@
-/*
- * Program 13 : Leftist Heap (min-heap) - insert, delete-min, find-min, display, verify
- * Topic      : Leftist Trees
- * Source     : Own program (no matching problem statement)
- * Idea       : s-value (null path length) s(NULL)=0, s(node)=1+s(right).
- *              Leftist property: s(left) >= s(right), so the right spine is
- *              short (<= log2(n+1)) and merge only walks right spines.
- * Time       : merge/insert/delete-min O(log n), find-min O(1)
- * Space      : O(n) tree, O(log n) recursion for merge
- */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -21,9 +11,9 @@ static int sval(Node *n) { return n ? n->s : 0; }
 static Node *merge(Node *a, Node *b) {
     if (!a) return b;
     if (!b) return a;
-    if (a->key > b->key) { Node *t = a; a = b; b = t; }   /* a has the smaller root */
+    if (a->key > b->key) { Node *t = a; a = b; b = t; }
     a->right = merge(a->right, b);
-    if (sval(a->left) < sval(a->right)) {                  /* restore leftist property */
+    if (sval(a->left) < sval(a->right)) {
         Node *t = a->left; a->left = a->right; a->right = t;
     }
     a->s = sval(a->right) + 1;
@@ -44,7 +34,7 @@ static Node *deleteMin(Node *root, int *out) {
     return merge(l, r);
 }
 
-/* sideways view: right subtree on top, left subtree at the bottom */
+
 static void show(Node *r, int depth) {
     if (!r) return;
     show(r->right, depth + 1);
@@ -54,10 +44,10 @@ static void show(Node *r, int depth) {
 
 static int verify(Node *r) {
     if (!r) return 1;
-    if (r->left  && r->left->key  < r->key) return 0;     /* heap order     */
+    if (r->left  && r->left->key  < r->key) return 0;
     if (r->right && r->right->key < r->key) return 0;
-    if (sval(r->left) < sval(r->right)) return 0;          /* leftist order  */
-    if (r->s != sval(r->right) + 1) return 0;              /* s-value correct */
+    if (sval(r->left) < sval(r->right)) return 0;
+    if (r->s != sval(r->right) + 1) return 0;
     return verify(r->left) && verify(r->right);
 }
 

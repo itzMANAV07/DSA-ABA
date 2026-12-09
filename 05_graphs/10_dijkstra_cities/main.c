@@ -1,11 +1,3 @@
-/*
- * Program 10 : Shortest Paths between Cities - Dijkstra's Algorithm
- * Topic      : Graphs and Graph Traversals
- * Source     : Own program (problem statement 5 covers only DFS/BFS)
- * Graph      : undirected, weighted (distance in km), adjacency matrix
- * Input      : N, N city names, E, E lines "u v w", source city index
- * Time       : O(V^2)      Space : O(V^2)
- */
 #include <stdio.h>
 #include <limits.h>
 

@@ -1,10 +1,3 @@
-/*
- * Program 04 : Binary Tree Utilities (height, size, leaves, level order, mirror)
- * Topic      : Trees and Tree Traversals
- * Source     : Own program (problem statements only cover level-order creation)
- * Input form : level order array, -1 means "no child" (so any tree shape works)
- * Time       : every operation O(n)      Space : O(n)
- */
 #include <stdio.h>
 #include <stdlib.h>
 
