@@ -1,0 +1,191 @@
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Queue A is empty (underflow).
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Enter priority and task name: Task added to queue A.
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Enter priority and task name: Task added to queue A.
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Enter priority and task name: Task added to queue A.
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Enter priority and task name: Task added to queue B.
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Enter priority and task name: Task added to queue B.
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Queue A (3 task(s)):
+            CleanLogs[p=5,s=1]
+      FixLogin[p=1,s=2]
+            BackupDB[p=3,s=1]
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Queue B (2 task(s)):
+      PatchServer[p=2,s=1]
+            SendReport[p=4,s=1]
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Merged. Queue A now has 5 task(s); queue B is empty.
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Queue A (5 task(s)):
+            BackupDB[p=3,s=1]
+      FixLogin[p=1,s=2]
+                  CleanLogs[p=5,s=1]
+            PatchServer[p=2,s=2]
+                  SendReport[p=4,s=1]
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Queue B (0 task(s)):
+   <empty>
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Executing task 'FixLogin' (priority 1)
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Executing task 'PatchServer' (priority 2)
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Executing task 'BackupDB' (priority 3)
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Executing task 'SendReport' (priority 4)
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Executing task 'CleanLogs' (priority 5)
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: Queue A is empty (underflow).
+
+--- Priority Task Scheduler (Leftist Heaps) ---
+1. Add task to queue A
+2. Add task to queue B
+3. Merge queue B into queue A
+4. Execute next task from A
+5. Display queue A
+6. Display queue B
+7. Exit
+Choice: 

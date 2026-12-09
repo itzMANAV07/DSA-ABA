@@ -1,0 +1,12 @@
+7
+Bengaluru Mysuru Chennai Hyderabad Pune Mumbai Goa
+8
+0 1 150
+0 2 350
+0 3 570
+1 2 480
+2 3 630
+3 4 560
+4 5 150
+0 4 840
+0

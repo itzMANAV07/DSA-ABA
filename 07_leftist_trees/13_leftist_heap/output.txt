@@ -1,0 +1,173 @@
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Heap is empty (underflow).
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Enter key: Inserted 10.
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Enter key: Inserted 5.
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Enter key: Inserted 20.
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Enter key: Inserted 3.
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Enter key: Inserted 8.
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Enter key: Inserted 15.
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Enter key: Inserted 25.
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Enter key: Inserted 1.
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: 1 (s=1)
+                  25 (s=1)
+            8 (s=2)
+                  15 (s=1)
+      3 (s=3)
+                  20 (s=1)
+            5 (s=2)
+                  10 (s=1)
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Minimum = 1
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: VALID leftist heap.
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Deleted minimum: 1
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Deleted minimum: 3
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: Deleted minimum: 5
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice:       10 (s=1)
+            20 (s=1)
+                  25 (s=1)
+8 (s=2)
+      15 (s=1)
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: VALID leftist heap.
+
+--- Leftist Heap (min) ---
+1. Insert
+2. Delete minimum
+3. Find minimum
+4. Display tree (right subtree on top)
+5. Verify leftist + heap properties
+6. Exit
+Choice: 

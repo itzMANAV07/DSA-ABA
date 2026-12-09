@@ -1,0 +1,77 @@
+
+--- Graph of Cities ---
+1. Create graph (adjacency matrix)
+2. Display matrix
+3. Reachable nodes using DFS
+4. Reachable nodes using BFS
+5. Exit
+Choice: Create the graph first.
+
+--- Graph of Cities ---
+1. Create graph (adjacency matrix)
+2. Display matrix
+3. Reachable nodes using DFS
+4. Reachable nodes using BFS
+5. Exit
+Choice: Number of cities (max 20): Enter 5 city names (single words): Enter the 5x5 adjacency matrix (row i = routes FROM city i):
+Graph created.
+
+--- Graph of Cities ---
+1. Create graph (adjacency matrix)
+2. Display matrix
+3. Reachable nodes using DFS
+4. Reachable nodes using BFS
+5. Exit
+Choice:               0   1   2   3   4   
+ 0 Bengaluru  0   1   1   0   0   
+ 1 Mysuru     0   0   0   1   0   
+ 2 Chennai    0   0   0   1   0   
+ 3 Hyderabad  0   0   0   0   0   
+ 4 Mumbai     1   0   0   0   0   
+
+--- Graph of Cities ---
+1. Create graph (adjacency matrix)
+2. Display matrix
+3. Reachable nodes using DFS
+4. Reachable nodes using BFS
+5. Exit
+Choice: Cities: 0=Bengaluru 1=Mysuru 2=Chennai 3=Hyderabad 4=Mumbai 
+Starting city number: DFS from Bengaluru: Bengaluru Mysuru Hyderabad Chennai 
+4 city(ies) reachable (including the start).
+
+--- Graph of Cities ---
+1. Create graph (adjacency matrix)
+2. Display matrix
+3. Reachable nodes using DFS
+4. Reachable nodes using BFS
+5. Exit
+Choice: Cities: 0=Bengaluru 1=Mysuru 2=Chennai 3=Hyderabad 4=Mumbai 
+Starting city number: BFS from Bengaluru: Bengaluru Mysuru Chennai Hyderabad 
+4 city(ies) reachable (including the start).
+
+--- Graph of Cities ---
+1. Create graph (adjacency matrix)
+2. Display matrix
+3. Reachable nodes using DFS
+4. Reachable nodes using BFS
+5. Exit
+Choice: Cities: 0=Bengaluru 1=Mysuru 2=Chennai 3=Hyderabad 4=Mumbai 
+Starting city number: DFS from Mumbai: Mumbai Bengaluru Mysuru Hyderabad Chennai 
+5 city(ies) reachable (including the start).
+
+--- Graph of Cities ---
+1. Create graph (adjacency matrix)
+2. Display matrix
+3. Reachable nodes using DFS
+4. Reachable nodes using BFS
+5. Exit
+Choice: Cities: 0=Bengaluru 1=Mysuru 2=Chennai 3=Hyderabad 4=Mumbai 
+Starting city number: Invalid city
+
+--- Graph of Cities ---
+1. Create graph (adjacency matrix)
+2. Display matrix
+3. Reachable nodes using DFS
+4. Reachable nodes using BFS
+5. Exit
+Choice: 

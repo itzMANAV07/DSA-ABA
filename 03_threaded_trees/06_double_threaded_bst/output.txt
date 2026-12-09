@@ -1,0 +1,99 @@
+
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Enter key: 
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Enter key: 
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Enter key: 
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Enter key: 
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Enter key: 
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Enter key: 
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Enter key: 
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Forward : 20 30 40 50 60 70 80 
+
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Backward: 80 70 60 50 40 30 20 
+
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Enter key: Predecessor of 20: none (smallest)
+Successor   of 20: 30
+
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Enter key: Predecessor of 80: 70
+Successor   of 80: none (largest)
+
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: Enter key: Key 55 not found.
+
+--- Double Threaded BST ---
+1. Insert
+2. Inorder (forward)
+3. Reverse inorder (backward)
+4. Successor and predecessor of a key
+5. Exit
+Choice: 

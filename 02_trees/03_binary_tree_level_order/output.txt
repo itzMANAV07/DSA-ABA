@@ -1,0 +1,48 @@
+
+--- Binary Tree ---
+1. Create Binary Tree
+2. Preorder
+3. Inorder
+4. Postorder
+5. Exit
+Choice: Tree is empty. Create it first.
+
+--- Binary Tree ---
+1. Create Binary Tree
+2. Preorder
+3. Inorder
+4. Postorder
+5. Exit
+Choice: How many elements? Enter 7 elements (level order): Tree created.
+
+--- Binary Tree ---
+1. Create Binary Tree
+2. Preorder
+3. Inorder
+4. Postorder
+5. Exit
+Choice: Preorder : 1 2 4 5 3 6 7 
+
+--- Binary Tree ---
+1. Create Binary Tree
+2. Preorder
+3. Inorder
+4. Postorder
+5. Exit
+Choice: Inorder  : 4 2 5 1 6 3 7 
+
+--- Binary Tree ---
+1. Create Binary Tree
+2. Preorder
+3. Inorder
+4. Postorder
+5. Exit
+Choice: Postorder: 4 5 2 6 7 3 1 
+
+--- Binary Tree ---
+1. Create Binary Tree
+2. Preorder
+3. Inorder
+4. Postorder
+5. Exit
+Choice: 

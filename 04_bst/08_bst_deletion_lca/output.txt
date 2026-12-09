@@ -1,0 +1,193 @@
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter key: 
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter key: 
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter key: 
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter key: 
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter key: 
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter key: 
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter key: 
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Inorder: 20 30 40 50 60 70 80 
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter key to delete: Deleted 20.
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Inorder: 30 40 50 60 70 80 
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter key to delete: Deleted 30.
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Inorder: 40 50 60 70 80 
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter key to delete: Deleted 50.
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Inorder: 40 60 70 80 
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter key to delete: Key 99 not found.
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Min = 40, Max = 80
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Height = 3
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter two keys: LCA(60, 80) = 60
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: Enter two keys: LCA(40, 60) = 60
+
+--- BST: Delete / Min-Max / Height / LCA ---
+1. Insert
+2. Delete
+3. Minimum and Maximum
+4. Height
+5. Lowest Common Ancestor
+6. Display inorder
+7. Exit
+Choice: 

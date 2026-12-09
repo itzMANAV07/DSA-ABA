@@ -1,0 +1,135 @@
+
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Enter key: 
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Enter key: 
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Enter key: 
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Enter key: 
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Enter key: 
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Enter key: 
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Enter key: 
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Enter key: 
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Enter key: Duplicate key 30 ignored.
+
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Inorder  : 20 25 30 40 50 60 70 80 
+
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Preorder : 50 30 20 25 40 70 60 80 
+
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Enter key: Inorder successor of 40 is 50
+
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Enter key: 80 is the last node; it has no successor.
+
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: Node   Left     Right       
+20     -        25          
+25     -        30(thread)  
+30     20       40          
+40     -        50(thread)  
+50     30       70          
+60     -        70(thread)  
+70     60       80          
+80     -        NULL(thread)
+
+--- Right Threaded BST ---
+1. Insert
+2. Inorder (threaded, no stack)
+3. Preorder (threaded, no stack)
+4. Inorder successor of a key
+5. Show node structure
+6. Exit
+Choice: 

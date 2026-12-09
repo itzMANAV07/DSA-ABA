@@ -1,0 +1,11 @@
+Number of cities: Enter 7 city names: Number of roads: Enter 8 roads as: city1 city2 distance
+Source city index: 
+Shortest distances from Bengaluru:
+City         Distance   Path
+Bengaluru    0          Bengaluru
+Mysuru       150        Bengaluru -> Mysuru
+Chennai      350        Bengaluru -> Chennai
+Hyderabad    570        Bengaluru -> Hyderabad
+Pune         840        Bengaluru -> Pune
+Mumbai       990        Bengaluru -> Pune -> Mumbai
+Goa          -          unreachable

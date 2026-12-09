@@ -1,0 +1,111 @@
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Create the table first.
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Table size m: Hash table of size 7 created.
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Enter ID Name Dept Salary: Stored at index 1 (no collision).
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Enter ID Name Dept Salary: Collision at index 1 -> stored at index 2 after 2 probes.
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Enter ID Name Dept Salary: Collision at index 1 -> stored at index 3 after 3 probes.
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Enter ID Name Dept Salary: Collision at index 3 -> stored at index 4 after 2 probes.
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Enter ID Name Dept Salary: Stored at index 0 (no collision).
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Enter ID Name Dept Salary: Collision at index 0 -> stored at index 5 after 6 probes.
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Enter ID Name Dept Salary: Employee ID 15 already exists.
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Enter Employee ID to search: FOUND at index 3 after 3 probe(s): ID=8 Name=Meena Dept=Fin Salary=60000.00
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Enter Employee ID to search: Employee ID 99 NOT FOUND.
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: Index Address          ID     Name         Dept     Salary
+0     0x55e5a69522c0   35     Neha         Ops      45000.00
+1     0x55e5a6952300   15     Asha         IT       55000.00
+2     0x55e5a6952340   22     Ravi         HR       48000.00
+3     0x55e5a6952380   8      Meena        Fin      60000.00
+4     0x55e5a69523c0   10     Kiran        IT       52000.00
+5     0x55e5a6952400   42     Arjun        IT       70000.00
+6     0x55e5a6952440   EMPTY
+
+--- Employee Hash Table (Linear Probing) ---
+1. Create hash table
+2. Insert employee
+3. Search employee
+4. Display table
+5. Exit
+Choice: 

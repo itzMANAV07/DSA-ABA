@@ -1,0 +1,138 @@
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: Enter roll name marks: Inserted in bucket 1.
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: Enter roll name marks: Inserted in bucket 1.
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: Enter roll name marks: Inserted in bucket 1.
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: Enter roll name marks: Inserted in bucket 1.
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: Enter roll name marks: Inserted in bucket 1.
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: Enter roll name marks: Roll 22 already exists.
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: [0] NULL
+[1] (29, Neha, 82.0) -> (1, Kiran, 67.0) -> (8, Meena, 91.5) -> (22, Ravi, 76.0) -> (15, Asha, 88.5) -> NULL
+[2] NULL
+[3] NULL
+[4] NULL
+[5] NULL
+[6] NULL
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: Enter roll: FOUND in bucket 1: 29 Neha 82.0
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: Enter roll: Roll 50 NOT FOUND.
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: Enter roll: Deleted roll 8 from bucket 1.
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: Enter roll: Roll 8 not found.
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: [0] NULL
+[1] (29, Neha, 82.0) -> (1, Kiran, 67.0) -> (22, Ravi, 76.0) -> (15, Asha, 88.5) -> NULL
+[2] NULL
+[3] NULL
+[4] NULL
+[5] NULL
+[6] NULL
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: n = 4, m = 7, load factor = 0.57
+
+--- Student Hash Table (Chaining, m=7) ---
+1. Insert
+2. Search
+3. Delete
+4. Display
+5. Load factor
+6. Exit
+Choice: 

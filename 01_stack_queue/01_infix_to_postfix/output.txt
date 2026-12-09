@@ -1,0 +1,51 @@
+
+--- Infix to Postfix ---
+1. Convert an expression
+2. Run built-in tests
+3. Exit
+Choice: Enter infix expression: Postfix  : A B C * + D E / -
+
+--- Infix to Postfix ---
+1. Convert an expression
+2. Run built-in tests
+3. Exit
+Choice: Enter infix expression: Postfix  : A B + C D ^ * E %
+
+--- Infix to Postfix ---
+1. Convert an expression
+2. Run built-in tests
+3. Exit
+Choice: Enter infix expression: Postfix  : a1 b2 c3 - d4 * +
+
+--- Infix to Postfix ---
+1. Convert an expression
+2. Run built-in tests
+3. Exit
+Choice: Enter infix expression: Invalid expression!
+
+--- Infix to Postfix ---
+1. Convert an expression
+2. Run built-in tests
+3. Exit
+Choice: Infix              Result                 Status
+A+B*C              A B C * +              PASS
+(A+B)*C            A B + C *              PASS
+A+B*C-D/E          A B C * + D E / -      PASS
+A^B^C              A B C ^ ^              PASS
+A-B-C              A B - C -              PASS
+(A+B)*(C-D)/E      A B + C D - * E /      PASS
+((A+B)*C)^D        A B + C * D ^          PASS
+a1+b2%c3           a1 b2 c3 % +           PASS
+10+20*30           10 20 30 * +           PASS
+A+*B               INVALID                PASS
+(A+B               INVALID                PASS
+A+B)               INVALID                PASS
+A B                INVALID                PASS
+()                 INVALID                PASS
+14 / 14 tests passed
+
+--- Infix to Postfix ---
+1. Convert an expression
+2. Run built-in tests
+3. Exit
+Choice: 

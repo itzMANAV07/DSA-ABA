@@ -1,0 +1,51 @@
+
+--- Binary Search Tree ---
+1. Create BST of N integers
+2. Traverse (Inorder, Preorder, Postorder)
+3. Search for a key
+4. Exit
+Choice: Tree is empty.
+
+--- Binary Search Tree ---
+1. Create BST of N integers
+2. Traverse (Inorder, Preorder, Postorder)
+3. Search for a key
+4. Exit
+Choice: Enter N: Enter 7 integers: BST created.
+
+--- Binary Search Tree ---
+1. Create BST of N integers
+2. Traverse (Inorder, Preorder, Postorder)
+3. Search for a key
+4. Exit
+Choice: Inorder  : 20 30 40 50 60 70 80 
+Preorder : 50 30 20 40 70 60 80 
+Postorder: 20 40 30 60 80 70 50 
+
+--- Binary Search Tree ---
+1. Create BST of N integers
+2. Traverse (Inorder, Preorder, Postorder)
+3. Search for a key
+4. Exit
+Choice: Enter KEY to search: Key 40 FOUND at depth 2.
+
+--- Binary Search Tree ---
+1. Create BST of N integers
+2. Traverse (Inorder, Preorder, Postorder)
+3. Search for a key
+4. Exit
+Choice: Enter KEY to search: Key 45 NOT FOUND in the BST.
+
+--- Binary Search Tree ---
+1. Create BST of N integers
+2. Traverse (Inorder, Preorder, Postorder)
+3. Search for a key
+4. Exit
+Choice: Enter KEY to search: Key 50 FOUND at depth 0.
+
+--- Binary Search Tree ---
+1. Create BST of N integers
+2. Traverse (Inorder, Preorder, Postorder)
+3. Search for a key
+4. Exit
+Choice: 
