@@ -12,4 +12,4 @@ A set of small C programs for practicing data structures and algorithms. They’
 - **Hashing:** linear probing and separate chaining
 - **Leftist trees:** a min-heap and a task scheduler
 
-Made by Manav
+~Made by Manav
