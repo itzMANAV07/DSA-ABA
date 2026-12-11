@@ -1,6 +1,6 @@
 # DSA-ABA
 
-A set of small C programs for practicing data structures and algorithms. They’re grouped by topic, and each program has its own notes and sample input and output.
+ABA ACTIVITY PROGRAMS IF YOU ARE USING IT DON'T FORGET TO FOLLOW ME AND LEAVE A STAR ON THIS REPO. HELPS ALOT :)
 
 ## Programs
 
