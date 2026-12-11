@@ -11,3 +11,5 @@ A set of small C programs for practicing data structures and algorithms. They’
 - **Graphs:** DFS/BFS and Dijkstra’s shortest-path algorithm
 - **Hashing:** linear probing and separate chaining
 - **Leftist trees:** a min-heap and a task scheduler
+
+Made by Manav
